@@ -155,5 +155,5 @@ Feel free to fork the project and submit pull requests. Suggestions and improvem
 
 ## 🙋‍♂️ Author
 
-**Vamsi Badam**
+**Kishora Kotani**
 
